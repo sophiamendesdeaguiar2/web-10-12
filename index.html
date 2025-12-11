@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form onsubmit="enviarDados()">
+        <label>Usuario:</label>
+        <input type="text" name="usuario" id="usuario-input">
+
+        <label>Senha:</label>
+        <input type="password" name="password" id="password-input">
+
+        <button type="submit">Enviar dados!</button>
+    </form>
+</body>
+<script>
+
+    function enviarDados() {
+        const inpuntName = document.getElementById("usuario-input");
+        const inputSenha = document.getElementById('password-input');
+
+        if (inpuntName.value == 'admin' && inputSenha.value == "1234") {
+            alert('usuario logou!')
+        }
+        else {
+            alert('ta fazendo bobeira, ne?')
+        }
+    }
+    
+    function enviarDados() {
+        event.preventDefault();
+        const inputName = document.getElementById("usuario-input");
+        const inputSenha = document.getElementById("password-input");
+
+        const usuario = inputName.value;
+        const senha = inputSenha.value;
+
+        if (usuario === 'admin' && senha === '1234') {
+            // Redireciona para outro site
+            window.location.href = "https://www.google.com";
+        } else {
+            alert('Credenciais inválidas.');
+        }
+    }
+</script>
+
+</html>
